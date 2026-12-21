@@ -45,6 +45,7 @@
 - [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) — 带广告法违禁词库、脚本质检与开头钩子模式的短视频制作参考项目。
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) — 含小红书 3:4 竖版图文套卡排版规范与字号底线的视觉设计参考。
 - [HeyChengC/vibe-knowledge-film](https://github.com/HeyChengC/vibe-knowledge-film) — 适合知识科普短视频的逐拍点亮图解与节奏设计思路。
+- [AceDataCloud/ProducerMCP](https://github.com/AceDataCloud/ProducerMCP) — 把已生成的歌曲拆成独立人声和伴奏供短视频混剪，可用任务 ID 回查分轨结果；调用云端接口需要 Ace Data Cloud 密钥，按量计费（Python / MIT）
 <!-- CATEGORY:video -->
 
 ---
