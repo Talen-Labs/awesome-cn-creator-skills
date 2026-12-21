@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-21",
+  "categories": {
+    "media": "一、社媒公开数据、评论导出与视频转文字",
+    "feishu": "二、飞书多维表格（Base）与办公协作自动化",
+    "video": "三、短视频混剪、动效宣传片、本地配音与视觉套卡",
+    "agent": "四、跨客户端 Agent 技能库与桌面自动化底座"
+  },
+  "items": [
+    {
+      "key": "gh:yzfly/douyin-mcp-server",
+      "name": "yzfly/douyin-mcp-server",
+      "url": "https://github.com/yzfly/douyin-mcp-server",
+      "category": "media",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:Liu-Bot24/bilibili-comment-capture",
+      "name": "Liu-Bot24/bilibili-comment-capture",
+      "url": "https://github.com/Liu-Bot24/bilibili-comment-capture",
+      "category": "media",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:Noctyn/bilibili-comment-exporter",
+      "name": "Noctyn/bilibili-comment-exporter",
+      "url": "https://github.com/Noctyn/bilibili-comment-exporter",
+      "category": "media",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:FeedMCP/xiaohongshu-comments-export",
+      "name": "FeedMCP/xiaohongshu-comments-export",
+      "url": "https://github.com/FeedMCP/xiaohongshu-comments-export",
+      "category": "media",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:jiji262/douyin-downloader",
+      "name": "jiji262/douyin-downloader",
+      "url": "https://github.com/jiji262/douyin-downloader",
+      "category": "media",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:Talen-Labs/bilibili-x-mcp",
+      "name": "Talen-Labs/bilibili-x-mcp",
+      "url": "https://github.com/Talen-Labs/bilibili-x-mcp",
+      "category": "media",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:Talen-Labs/skills",
+      "name": "Talen-Labs/skills",
+      "url": "https://github.com/Talen-Labs/skills",
+      "category": "media",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:HeiGeAi/HeiGe-CommentRadar",
+      "name": "HeiGeAi/HeiGe-CommentRadar",
+      "url": "https://github.com/HeiGeAi/HeiGe-CommentRadar",
+      "category": "feishu",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:siuserxiaowei/xiaowei-douyin-to-feishu",
+      "name": "siuserxiaowei/xiaowei-douyin-to-feishu",
+      "url": "https://github.com/siuserxiaowei/xiaowei-douyin-to-feishu",
+      "category": "feishu",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:fastrepl/anarlog",
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "category": "feishu",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:Leonxlnx/cinetic",
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "category": "video",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:debpalash/VoiceStudio",
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "category": "video",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:xianyu110/ecommerce-video-skills",
+      "name": "xianyu110/ecommerce-video-skills",
+      "url": "https://github.com/xianyu110/ecommerce-video-skills",
+      "category": "video",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:xixihhhh/clipforge",
+      "name": "xixihhhh/clipforge",
+      "url": "https://github.com/xixihhhh/clipforge",
+      "category": "video",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:alchaincyf/huashu-design",
+      "name": "alchaincyf/huashu-design",
+      "url": "https://github.com/alchaincyf/huashu-design",
+      "category": "video",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:HeyChengC/vibe-knowledge-film",
+      "name": "HeyChengC/vibe-knowledge-film",
+      "url": "https://github.com/HeyChengC/vibe-knowledge-film",
+      "category": "video",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:sickn33/agentic-awesome-skills",
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "category": "agent",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:lymvista/DeskDive",
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "category": "agent",
+      "added_date": "2026-12-21"
+    },
+    {
+      "key": "gh:Talen-Labs/viral-content-skill",
+      "name": "Talen-Labs/viral-content-skill",
+      "url": "https://github.com/Talen-Labs/viral-content-skill",
+      "category": "agent",
+      "added_date": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+# 中文自媒体与飞书实战 Agent Skills / MCP 精选
+
+这里整理面向中文自媒体运营、短视频创作、飞书多维表格和日常办公自动化的开源 Agent Skills、MCP 工具与现成脚本。
+
+分类里优先放外部的免费开源项目，方便按需自搭或直接参考；遇到需要免维护、免折腾本地环境的场景，也列出了可直接打开使用的网页工具和对应的收费说明。
+
+## 目录
+
+- [一、社媒公开数据、评论导出与视频转文字](#一社媒公开数据评论导出与视频转文字)
+- [二、飞书多维表格（Base）与办公协作自动化](#二飞书多维表格base与办公协作自动化)
+- [三、短视频混剪、动效宣传片、本地配音与视觉套卡](#三短视频混剪动效宣传片本地配音与视觉套卡)
+- [四、跨客户端 Agent 技能库与桌面自动化底座](#四跨客户端-agent-技能库与桌面自动化底座)
+
+---
+
+## 一、社媒公开数据、评论导出与视频转文字
+
+- [yzfly/douyin-mcp-server](https://github.com/yzfly/douyin-mcp-server) — 抖音无水印视频解析与语音文案提取 MCP 服务端。
+- [Liu-Bot24/bilibili-comment-capture](https://github.com/Liu-Bot24/bilibili-comment-capture) — 浏览器插件，抓取、搜索、复制并导出 B 站视频评论。
+- [Noctyn/bilibili-comment-exporter](https://github.com/Noctyn/bilibili-comment-exporter) — B 站评论区油猴导出脚本，支持主评论与楼中楼，带 UTF-8 BOM 避免 Excel 乱码。
+- [FeedMCP/xiaohongshu-comments-export](https://github.com/FeedMCP/xiaohongshu-comments-export) — 免登录、免 Cookie 导出小红书笔记评论的工具，附 AI 脱敏处理。
+- [jiji262/douyin-downloader](https://github.com/jiji262/douyin-downloader) — 抖音批量下载与本地 SQLite 去重备份工具。
+- [Talen-Labs/bilibili-x-mcp](https://github.com/Talen-Labs/bilibili-x-mcp) — 免费免密钥查询 B 站公开视频详情、热门榜和 X 公开帖子的 stdio MCP 工具（Node.js 22+，`PolyForm Noncommercial 1.0.0`，匿名共享限流）。
+- [Talen-Labs/skills](https://github.com/Talen-Labs/skills) — 可通过 `npx skills add Talen-Labs/skills` 按需安装的 13 款社媒分析技能目录（底层共享核心见 [Talen-Labs/talen-api-skill](https://github.com/Talen-Labs/talen-api-skill)，MIT）。
+- 网页端免安装替代（按成功次数计费，按月付口径折算 `1,000 点 ≈ 1 元`，注册每月送 `1,000 点`）：[工具怪创作者工具总览](https://api.talenlabs.com/api-hub/creator-tools)、[评论导出 Excel](https://api.talenlabs.com/api-hub/comment-export)、[视频转文字与 B 站字幕](https://api.talenlabs.com/api-hub/video-to-text)、[抖音低粉爆款](https://api.talenlabs.com/api-hub/douyin-hits)。
+<!-- CATEGORY:media -->
+
+---
+
+## 二、飞书多维表格（Base）与办公协作自动化
+
+- [HeiGeAi/HeiGe-CommentRadar](https://github.com/HeiGeAi/HeiGe-CommentRadar) — 多平台评论监控雷达，支持同步到飞书多维表格做后续跟进。
+- [siuserxiaowei/xiaowei-douyin-to-feishu](https://github.com/siuserxiaowei/xiaowei-douyin-to-feishu) — 抖音逐字稿提取并去重写入飞书文档的 Agent Skill。
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 开源本地优先的私密会议记事与转写工具（Rust / GPUI，不拉机器人进会，本地 SQLite 存储）。
+- 实操教程与飞书字段捷径说明：[TalenLabs 教程中心](https://www.talenlabs.com/guides/)（含抖音评论导出、B 站字幕整理、低粉爆款筛查与飞书表格使用说明）。
+<!-- CATEGORY:feishu -->
+
+---
+
+## 三、短视频混剪、动效宣传片、本地配音与视觉套卡
+
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — Cinetic v3 动效设计技能（含 Codex / Claude Code 插件与 Remotion 套件），根据文字需求编写脚本、做动效、配乐并导出 1080p60 产品演示片，保留可修改源码（TypeScript）。
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — 本地运行的开源语音工作台，支持 646 种语言的声音克隆、视频配音、听写、转写和有声书（Python，`AGPL-3.0`，自用做内容可以，闭源包进对外 SaaS 前请先评估协议）。
+- [xianyu110/ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) — 电商短视频分镜、爆款拆解与关键词字幕高亮相关技能集合。
+- [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) — 带广告法违禁词库、脚本质检与开头钩子模式的短视频制作参考项目。
+- [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) — 含小红书 3:4 竖版图文套卡排版规范与字号底线的视觉设计参考。
+- [HeyChengC/vibe-knowledge-film](https://github.com/HeyChengC/vibe-knowledge-film) — 适合知识科普短视频的逐拍点亮图解与节奏设计思路。
+<!-- CATEGORY:video -->
+
+---
+
+## 四、跨客户端 Agent 技能库与桌面自动化底座
+
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 收录 3,882+ 个可安装 `SKILL.md` 的大型技能库，支持 Claude Code、Codex、Cursor 和 Gemini CLI，附本地检索安装工具（Python，MIT）。
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 约 10–14 MB 的轻量跨平台桌面控制工具（Rust，支持 macOS / Linux / Windows，无 Electron 依赖），接 stdio MCP，物理键鼠一动立刻暂停，危险操作弹本地确认框（`MIT OR Apache-2.0`）。
+- [Talen-Labs/viral-content-skill](https://github.com/Talen-Labs/viral-content-skill) — 从社媒公开链接或关键词读取作品、互动数据、评论与口播的通用分析技能（MIT）。
+<!-- CATEGORY:agent -->
+
+---
+
+本清单由 `TalenLabs（工具怪）`（主体：友帮互联（北京）科技有限公司，官网 https://www.talenlabs.com/ ，与海外同名域名 `talentlabs.org` 无关）持续维护；日常新增条目由定时脚本与 AI 辅助筛查并经核对。
