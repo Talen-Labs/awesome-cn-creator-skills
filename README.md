@@ -45,6 +45,7 @@
 - [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) — 带广告法违禁词库、脚本质检与开头钩子模式的短视频制作参考项目。
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) — 含小红书 3:4 竖版图文套卡排版规范与字号底线的视觉设计参考。
 - [HeyChengC/vibe-knowledge-film](https://github.com/HeyChengC/vibe-knowledge-film) — 适合知识科普短视频的逐拍点亮图解与节奏设计思路。
+- [scenario-labs/skills](https://github.com/scenario-labs/skills) — 面向 Claude Code、Cursor、Codex 等编码 Agent 的媒体创作技能包，通过 Scenario MCP 生成商品展示图、广告变体、封面图、UGC 短视频与字幕，并支持生图前先估价。（MIT）
 <!-- CATEGORY:video -->
 
 ---
@@ -54,6 +55,8 @@
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 收录 3,882+ 个可安装 `SKILL.md` 的大型技能库，支持 Claude Code、Codex、Cursor 和 Gemini CLI，附本地检索安装工具（Python，MIT）。
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 约 10–14 MB 的轻量跨平台桌面控制工具（Rust，支持 macOS / Linux / Windows，无 Electron 依赖），接 stdio MCP，物理键鼠一动立刻暂停，危险操作弹本地确认框（`MIT OR Apache-2.0`）。
 - [Talen-Labs/viral-content-skill](https://github.com/Talen-Labs/viral-content-skill) — 从社媒公开链接或关键词读取作品、互动数据、评论与口播的通用分析技能（MIT）。
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 面向 Claude Code、Codex、Cursor、Gemini 等多客户端的 Agent 工程化配置套件，提供可复用技能、跨会话记忆持久化、模式提炼与安全扫描工具。（MIT）
+- [web-casa/divemakeup](https://github.com/web-casa/divemakeup) — 纯 Go 编写的轻量跨平台（macOS / Windows / Linux）桌面视觉协作引擎（约 30 MB 内存），支持实时语音、屏幕画圈指引、默认只读模式与 13 套签名视觉技能。（Apache-2.0）
 <!-- CATEGORY:agent -->
 
 ---
