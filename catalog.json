@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "categories": {
     "media": "一、社媒公开数据、评论导出与视频转文字",
     "feishu": "二、飞书多维表格（Base）与办公协作自动化",
@@ -161,6 +161,27 @@
       "url": "https://github.com/web-casa/divemakeup",
       "category": "agent",
       "added_date": "2026-12-22"
+    },
+    {
+      "key": "gh:google/skills",
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "category": "agent",
+      "added_date": "2026-12-23"
+    },
+    {
+      "key": "gh:nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "agent",
+      "added_date": "2026-12-23"
+    },
+    {
+      "key": "gh:MengTo/Skills",
+      "name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "category": "video",
+      "added_date": "2026-12-23"
     }
   ]
 }
