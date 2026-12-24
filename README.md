@@ -60,6 +60,9 @@
 - [web-casa/divemakeup](https://github.com/web-casa/divemakeup) — 纯 Go 编写的轻量跨平台（macOS / Windows / Linux）桌面视觉协作引擎（约 30 MB 内存），支持实时语音、屏幕画圈指引、默认只读模式与 13 套签名视觉技能。（Apache-2.0）
 - [google/skills](https://github.com/google/skills) — 谷歌官方开源的 Agent Skills 仓库，遵循 agentskills.io 规范，涵盖 Gemini API、Genkit 与谷歌云技能，支持 npx skills add 一键安装并自带技能发现工具。（Apache-2.0）
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 面向编程 Agent 的 UI/UX 设计智能技能库，内置 194 条设计推理规则与 80 种风格方案及配套 CLI，提供完整简体中文说明。（MIT）
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 自动抓取浏览器网络请求并生成带类型的 API 客户端脚本，自带 Claude Code、Codex 与 Cursor 技能包。（MIT）
+- [PycKamil/skyfall](https://github.com/PycKamil/skyfall) — 完全在苹果芯片 Mac 本地跑的屏幕理解与操作代理，屏幕画面不上传云端，每步操作前先请示确认。（MIT）
+- [qybaihe/skyphone](https://github.com/qybaihe/skyphone) — 用语音或文字远程指挥安卓手机的工具，内置安卓独立安装包与 Agent MCP 设备控制能力，支持简体中文界面。（MIT）
 <!-- CATEGORY:agent -->
 
 ---

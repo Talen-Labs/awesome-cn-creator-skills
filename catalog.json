@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "categories": {
     "media": "一、社媒公开数据、评论导出与视频转文字",
     "feishu": "二、飞书多维表格（Base）与办公协作自动化",
@@ -182,6 +182,27 @@
       "url": "https://github.com/MengTo/Skills",
       "category": "video",
       "added_date": "2026-12-23"
+    },
+    {
+      "key": "gh:kalil0321/reverse-api-engineer",
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "category": "agent",
+      "added_date": "2026-12-24"
+    },
+    {
+      "key": "gh:PycKamil/skyfall",
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "category": "agent",
+      "added_date": "2026-12-24"
+    },
+    {
+      "key": "gh:qybaihe/skyphone",
+      "name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "category": "agent",
+      "added_date": "2026-12-24"
     }
   ]
 }
