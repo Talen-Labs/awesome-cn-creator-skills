@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "categories": {
     "media": "一、社媒公开数据、评论导出与视频转文字",
     "feishu": "二、飞书多维表格（Base）与办公协作自动化",
@@ -203,6 +203,27 @@
       "url": "https://github.com/qybaihe/skyphone",
       "category": "agent",
       "added_date": "2026-12-24"
+    },
+    {
+      "key": "gh:google-gemini/demolab",
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "category": "agent",
+      "added_date": "2026-12-25"
+    },
+    {
+      "key": "gh:Thysrael/Horizon",
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "category": "feishu",
+      "added_date": "2026-12-25"
+    },
+    {
+      "key": "gh:yetone/alma",
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "category": "agent",
+      "added_date": "2026-12-25"
     }
   ]
 }

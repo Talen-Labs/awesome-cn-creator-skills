@@ -33,6 +33,7 @@
 - [siuserxiaowei/xiaowei-douyin-to-feishu](https://github.com/siuserxiaowei/xiaowei-douyin-to-feishu) — 抖音逐字稿提取并去重写入飞书文档的 Agent Skill。
 - [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 开源本地优先的私密会议记事与转写工具（Rust / GPUI，不拉机器人进会，本地 SQLite 存储）。
 - 实操教程与飞书字段捷径说明：[TalenLabs 教程中心](https://www.talenlabs.com/guides/)（含抖音评论导出、B 站字幕整理、低粉爆款筛查与飞书表格使用说明）。
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 开源 AI 信息雷达，支持聚合 RSS、X、GitHub、Reddit 等多源资讯并按自定义规则评分去重，生成中英文每日简报并原生推送至飞书与微信。（MIT）
 <!-- CATEGORY:feishu -->
 
 ---
@@ -63,6 +64,8 @@
 - [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 自动抓取浏览器网络请求并生成带类型的 API 客户端脚本，自带 Claude Code、Codex 与 Cursor 技能包。（MIT）
 - [PycKamil/skyfall](https://github.com/PycKamil/skyfall) — 完全在苹果芯片 Mac 本地跑的屏幕理解与操作代理，屏幕画面不上传云端，每步操作前先请示确认。（MIT）
 - [qybaihe/skyphone](https://github.com/qybaihe/skyphone) — 用语音或文字远程指挥安卓手机的工具，内置安卓独立安装包与 Agent MCP 设备控制能力，支持简体中文界面。（MIT）
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) — 谷歌 Gemini 团队开源的创意与前端设计 Agent 技能库，含深度调研、前端设计、2.5D 视差故事页与图解生成技能，支持 npx skills add 一键安装。（Apache-2.0）
+- [yetone/alma](https://github.com/yetone/alma) — 跨端 AI Agent 调度客户端（支持 macOS、Windows、Linux、iOS 与 Android），可将多路本地与远程编码 Agent 收进统一聊天界面并随时在手机端批复，内置浏览器与本地记忆。（MIT）
 <!-- CATEGORY:agent -->
 
 ---
