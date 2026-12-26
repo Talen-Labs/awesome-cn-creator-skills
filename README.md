@@ -23,6 +23,7 @@
 - [Talen-Labs/bilibili-x-mcp](https://github.com/Talen-Labs/bilibili-x-mcp) — 免费免密钥查询 B 站公开视频详情、热门榜和 X 公开帖子的 stdio MCP 工具（Node.js 22+，`PolyForm Noncommercial 1.0.0`，匿名共享限流）。
 - [Talen-Labs/skills](https://github.com/Talen-Labs/skills) — 可通过 `npx skills add Talen-Labs/skills` 按需安装的 13 款社媒分析技能目录（底层共享核心见 [Talen-Labs/talen-api-skill](https://github.com/Talen-Labs/talen-api-skill)，MIT）。
 - 网页端免安装替代（按成功次数计费，按月付口径折算 `1,000 点 ≈ 1 元`，注册每月送 `1,000 点`）：[工具怪创作者工具总览](https://api.talenlabs.com/api-hub/creator-tools)、[评论导出 Excel](https://api.talenlabs.com/api-hub/comment-export)、[视频转文字与 B 站字幕](https://api.talenlabs.com/api-hub/video-to-text)、[抖音低粉爆款](https://api.talenlabs.com/api-hub/douyin-hits)。
+- [taehnkim/webxtract](https://github.com/taehnkim/webxtract) — 不到 100 KB、零运行时依赖的本地 HTML 正文抽取工具，不靠大模型就能把网页洗成标题、作者和 Markdown，专门优化过中文页面与长导航栏去噪（Node.js 20+ 与浏览器均可跑）。（MIT）
 <!-- CATEGORY:media -->
 
 ---
@@ -48,6 +49,7 @@
 - [HeyChengC/vibe-knowledge-film](https://github.com/HeyChengC/vibe-knowledge-film) — 适合知识科普短视频的逐拍点亮图解与节奏设计思路。
 - [scenario-labs/skills](https://github.com/scenario-labs/skills) — 面向 Claude Code、Cursor、Codex 等编码 Agent 的媒体创作技能包，通过 Scenario MCP 生成商品展示图、广告变体、封面图、UGC 短视频与字幕，并支持生图前先估价。（MIT）
 - [MengTo/Skills](https://github.com/MengTo/Skills) — DesignCode 作者开源的落地页视觉动效与创作流技能集合，包含将项目开发历程拆成 5 章视频教程脚本（plan-youtube-tutorial）及网页特效技能。（MIT）
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) — 代码驱动的电影与动态视觉制作引擎，把 3D 建模、光线追踪、2D 动态排版、剪辑时间轴与音效母带合进同一套代码，支持 Apple Silicon 硬件加速与 Agent 逐帧校验。（MIT）
 <!-- CATEGORY:video -->
 
 ---
@@ -66,6 +68,8 @@
 - [qybaihe/skyphone](https://github.com/qybaihe/skyphone) — 用语音或文字远程指挥安卓手机的工具，内置安卓独立安装包与 Agent MCP 设备控制能力，支持简体中文界面。（MIT）
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) — 谷歌 Gemini 团队开源的创意与前端设计 Agent 技能库，含深度调研、前端设计、2.5D 视差故事页与图解生成技能，支持 npx skills add 一键安装。（Apache-2.0）
 - [yetone/alma](https://github.com/yetone/alma) — 跨端 AI Agent 调度客户端（支持 macOS、Windows、Linux、iOS 与 Android），可将多路本地与远程编码 Agent 收进统一聊天界面并随时在手机端批复，内置浏览器与本地记忆。（MIT）
+- [thesysdev/openui](https://github.com/thesysdev/openui) — 生成式 UI 开源标准，用精简的 OpenUI Lang 替代冗长 JSON（最高省 67% token），让 AI 在回复时流式渲染图表、表单和聊天软件原生交互卡片。（MIT）
+- [thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol) — 用普通 HTTPS 权限链接把任何能开网页的大模型连到本地工具或 MCP 服务，不用装客户端插件或 SDK，并带权限管理面板与字段映射保存。（MIT）
 <!-- CATEGORY:agent -->
 
 ---

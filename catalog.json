@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "categories": {
     "media": "一、社媒公开数据、评论导出与视频转文字",
     "feishu": "二、飞书多维表格（Base）与办公协作自动化",
@@ -224,6 +224,34 @@
       "url": "https://github.com/yetone/alma",
       "category": "agent",
       "added_date": "2026-12-25"
+    },
+    {
+      "key": "gh:taehnkim/webxtract",
+      "name": "taehnkim/webxtract",
+      "url": "https://github.com/taehnkim/webxtract",
+      "category": "media",
+      "added_date": "2026-12-26"
+    },
+    {
+      "key": "gh:anomalyco/bloodshot",
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "category": "video",
+      "added_date": "2026-12-26"
+    },
+    {
+      "key": "gh:thesysdev/openui",
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "category": "agent",
+      "added_date": "2026-12-26"
+    },
+    {
+      "key": "gh:thom-heinrich/piratecontextprotocol",
+      "name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "category": "agent",
+      "added_date": "2026-12-26"
     }
   ]
 }
